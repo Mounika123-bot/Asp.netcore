@@ -16,7 +16,7 @@ builder.Services.AddSwaggerGen(c =>
         Description = "A simple ASP.NET Core Web API example with Swagger"
     });
 });
-// Student Feature
+// Learning Git
 var app = builder.Build();
 
 // ✅ Enable Swagger middleware
