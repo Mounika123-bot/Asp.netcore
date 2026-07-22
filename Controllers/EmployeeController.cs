@@ -10,9 +10,6 @@ namespace AspNetCore.Controllers
     [Route("api/[controller]")]
     public class EmployeeController : ControllerBase
     {
-        // In-memory list for demo purposes
-        // In-memory list for demo purposes
-        // In-memory list for demo purposes
 
         private static List<Employee> Employees = new List<Employee>
         {
